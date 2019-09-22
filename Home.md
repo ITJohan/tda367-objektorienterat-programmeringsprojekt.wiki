@@ -1,1 +1,1 @@
-Welcome to the tda367-objektorienterat-programmeringsprojekt wiki!
+Welcome to the Watchr wiki!
